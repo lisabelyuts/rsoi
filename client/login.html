@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Вход</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+<header>
+  <div><a href="/"><strong>Books Review</strong></a></div>
+  <nav>
+    <a href="/">Каталог</a>
+    <a id="adminLink" class="hidden" href="/admin.html">Управление книгами</a>
+    <a id="loginLink" href="/login.html">Вход</a>
+    <a id="regLink" href="/register.html">Регистрация</a>
+    <a id="logoutLink" class="hidden" href="#">Выход</a>
+  </nav>
+</header>
+
+<h2>Вход</h2>
+<label>Email <input id="email" type="email" /></label>
+<label>Пароль <input id="password" type="password" /></label>
+<button id="loginBtn">Войти</button>
+<p>Нет аккаунта? <a href="/register.html">Регистрация</a></p>
+
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

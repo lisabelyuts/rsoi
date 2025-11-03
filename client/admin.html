@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Управление книгами</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+<header>
+  <div><a href="/"><strong>Books Review</strong></a></div>
+  <nav>
+    <a href="/">Каталог</a>
+    <a id="adminLink" href="/admin.html">Управление книгами</a>
+    <a id="logoutLink" href="#">Выход</a>
+  </nav>
+</header>
+
+<h2>Управление книгами</h2>
+
+<section class="card">
+  <h3>Добавить/обновить книгу</h3>
+
+  <div class="form">
+    <div class="row">
+      <label for="book_id">book_id (пусто для новой)</label>
+      <input id="book_id" type="number" />
+    </div>
+
+    <div class="row">
+      <label for="title">Название</label>
+      <input id="title" type="text" />
+    </div>
+
+    <div class="row">
+      <label for="publication_year">Год</label>
+      <input id="publication_year" type="number" />
+    </div>
+
+    <div class="row">
+      <label for="authorsSelect">Авторы</label>
+      <select id="authorsSelect" multiple size="6"></select>
+      <small class="hint">Удерживайте Ctrl/Cmd для мультивыбора. Список берётся из таблицы authors.</small>
+    </div>
+
+    <div class="row" style="border:1px dashed #ddd; padding:10px; border-radius:8px;">
+      <label>Добавить автора (если его нет в списке)</label>
+      <input id="newAuthorName" type="text" placeholder="ФИО автора" />
+      <input id="newAuthorCountry" type="text" placeholder="Страна (необязательно)" />
+      <button id="addAuthorBtn" type="button">Добавить автора</button>
+      <small class="hint">После добавления автор появится в списке и будет выбран автоматически.</small>
+    </div>
+
+
+    <div class="row">
+      <label for="genresSelect">Жанры</label>
+      <select id="genresSelect" multiple size="6"></select>
+      <small class="hint">Список берётся из таблицы genres.</small>
+    </div>
+
+    <div class="row">
+      <label for="description">Описание</label>
+      <textarea id="description" rows="4"></textarea>
+    </div>
+
+    <div class="row">
+      <label for="cover_url">Обложка (URL)</label>
+      <input id="cover_url" type="text" placeholder="https://...jpg" />
+      <div style="display:flex; align-items:center; gap:12px; margin-top:6px;">
+      <img id="coverPreview" class="cover-preview" alt="Превью обложки" />
+      <button id="checkCoverBtn" type="button">Проверить ссылку</button>
+    </div>
+  <small class="hint">После сохранения эта ссылка будет показана в каталоге. Если сайт блокирует хотлинк — используйте другой URL или загрузите на хостинг, который разрешает прямые ссылки.</small>
+</div>
+
+<div class="row">
+      <button id="saveBook">Сохранить</button>
+    </div>
+  </div>
+</section>
+
+<h3>Список</h3>
+<div id="list"></div>
+
+<script src="/js/api.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

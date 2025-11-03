@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Книги</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+<header>
+  <div><strong>Books Review</strong></div>
+  <nav>
+    <a href="/">Каталог</a>
+    <a id="adminLink" class="hidden" href="/admin.html">Управление книгами</a>
+    <a id="loginLink" href="/login.html">Вход</a>
+    <a id="regLink" href="/register.html">Регистрация</a>
+    <a id="logoutLink" class="hidden" href="#">Выход</a>
+  </nav>
+</header>
+
+<h2>Каталог книг</h2>
+<div id="list" class="tiles"></div>
+
+<script src="/js/api.js"></script>
+<script src="/js/books.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Книга</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+<header>
+  <div><a href="/"><strong>Books Review</strong></a></div>
+  <nav>
+    <a href="/">Каталог</a>
+    <a id="adminLink" class="hidden" href="/admin.html">Управление книгами</a>
+    <a id="loginLink" href="/login.html">Вход</a>
+    <a id="regLink" href="/register.html">Регистрация</a>
+    <a id="logoutLink" class="hidden" href="#">Выход</a>
+  </nav>
+</header>
+
+<div id="book"></div>
+
+<section id="addReview" class="card hidden">
+  <h3>Оставить отзыв</h3>
+  <div class="review-form">
+    <div class="row">
+      <label>Оценка</label>
+      <div id="ratingHearts" class="hearts" aria-label="Оценка от 1 до 5"></div>
+      <input type="hidden" id="rating" />
+    </div>
+    <div class="row">
+      <label for="review_text">Текст</label>
+      <textarea id="review_text" rows="4" placeholder="Поделитесь впечатлениями..."></textarea>
+    </div>
+    <button id="saveReviewBtn" type="button">Сохранить</button>
+  </div>
+</section>
+
+<h3>Отзывы</h3>
+<div id="reviews"></div>
+
+<script src="/js/api.js"></script>
+<script src="/js/reviews.js"></script>
+</body>
+</html>
